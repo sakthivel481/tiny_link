@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Typography */
+body { font-family: sans-serif; }
+
+/* Dark mode */
+@media (prefers-color-scheme: dark) {
+  body { background: #111; color: #eee; }
+}
